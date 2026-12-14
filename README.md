@@ -20,11 +20,11 @@ Crowd-sourced world map data, editing tools, and extracts. Start here for free b
 ## Desktop GIS
 
 ### QGIS
-Leading free/open-source desktop GIS — editing, cartography, analysis, and a large plugin ecosystem. QGIS 4.0 (Qt6-based) was released in March 2026; the latest feature release is 4.2 (July 2026).
+Leading free/open-source desktop GIS — editing, cartography, analysis, and a large plugin ecosystem. QGIS 4.0 (Qt6-based) was released in March 2026; the latest feature release is 4.4 (November 2026), the long-term release candidate for the 4.x series; 3.44 remains the current LTR.
 
 - https://qgis.org/
 - https://docs.qgis.org/
-- https://github.com/qgis/QGIS ![GitHub stars](https://img.shields.io/github/stars/qgis/QGIS?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/qgis/QGIS?style=flat)
+- https://github.com/qgis/QGIS ![GitHub stars](https://img.shields.io/github/stars/qgis/QGIS?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/qgis/QGIS?style=flat)
 - https://changelog.qgis.org/ — release changelogs (4.x series)
 
 ### GRASS (formerly GRASS GIS)
@@ -41,17 +41,17 @@ Windows-friendly open-source GIS desktop and related projects. The website is no
 - https://github.com/MapWindow/MapWindow5 ![GitHub stars](https://img.shields.io/github/stars/MapWindow/MapWindow5?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2020%2F06%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/MapWindow/MapWindow5?style=flat)
 
 ### RustGIS
-Fast, free, open-source GIS written in pure Rust (Apache-2.0) from opengeos — runs as a desktop app (Windows / macOS / Linux) and in the browser via WebAssembly; vector, raster and LiDAR data, 1,000+ geoprocessing tools, layouts, WebAssembly plugins, and a built-in AI assistant. Young but fast-moving project (first release Oct 2026; v0.6.0 runs geoprocessing in the background with progress/cancel, exports layouts as vector PDF/SVG, and reads CityJSON and cloud-optimized GeoTIFFs in place).
+Fast, free, open-source GIS written in pure Rust (Apache-2.0) from opengeos — runs as a desktop app (Windows / macOS / Linux) and in the browser via WebAssembly; vector, raster and LiDAR data, 1,000+ geoprocessing tools, layouts, WebAssembly plugins, and a built-in AI assistant. Young but fast-moving project (first release Oct 2026; v0.11.0, December 2026, adds a coordinate-system catalog window, point clustering and richer symbology, following the configurable AI Assistant and QGIS print-layout import of v0.10.0).
 
 - https://rustgis.app/
 - https://web.rustgis.app/ — browser version
-- https://github.com/opengeos/RustGIS ![GitHub stars](https://img.shields.io/github/stars/opengeos/RustGIS?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/RustGIS?style=flat)
+- https://github.com/opengeos/RustGIS ![GitHub stars](https://img.shields.io/github/stars/opengeos/RustGIS?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/RustGIS?style=flat)
 
 ### GeoLibre
-Lightweight, cloud-native GIS platform from opengeos, built on MapLibre GL JS, DuckDB and Tauri — runs in the web browser, as a desktop app, on mobile, and inside Jupyter notebooks; plugin marketplace, in-browser geoprocessing via WebAssembly ([geolibre-rust](https://github.com/opengeos/geolibre-rust) ![GitHub stars](https://img.shields.io/github/stars/opengeos/geolibre-rust?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F12-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/geolibre-rust?style=flat)), and an R interface.
+Lightweight, cloud-native GIS platform from opengeos, built on MapLibre GL JS, DuckDB and Tauri — runs in the web browser, as a desktop app, on mobile, and inside Jupyter notebooks; plugin marketplace, in-browser geoprocessing via WebAssembly ([geolibre-rust](https://github.com/opengeos/geolibre-rust) ![GitHub stars](https://img.shields.io/github/stars/opengeos/geolibre-rust?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/geolibre-rust?style=flat)), and an R interface.
 
 - https://geolibre.app/
-- https://github.com/opengeos/GeoLibre ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/opengeos/GeoLibre?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/GeoLibre?style=flat)
+- https://github.com/opengeos/GeoLibre ![GitHub stars](https://img.shields.io/github/stars/opengeos/GeoLibre?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/GeoLibre?style=flat)
 
 ## ArcGIS / Esri
 
@@ -141,7 +141,7 @@ Fast, interactive deck.gl-based vector data visualization in Jupyter, built on G
 Swiss-army knife for raster/vector format conversion and processing.
 
 - https://gdal.org/
-- https://github.com/OSGeo/gdal ![GitHub stars](https://img.shields.io/github/stars/OSGeo/gdal?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F08%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OSGeo/gdal?style=flat)
+- https://github.com/OSGeo/gdal ![GitHub stars](https://img.shields.io/github/stars/OSGeo/gdal?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F11-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OSGeo/gdal?style=flat)
 
 ### PostGIS
 Spatial extension for PostgreSQL — storage, indexes, and spatial SQL.
@@ -170,10 +170,16 @@ Open-source server for OGC services (WMS, WFS, WMTS, and more).
 - https://geoserver.org/
 
 ### Martin
-Fast Rust vector-tile server from the MapLibre project — serves PostGIS tables/functions, PMTiles, MBTiles, COG, GeoJSON, and GeoParquet; includes `martin-cp` for tile generation and `mbtiles` tooling.
+Fast Rust vector-tile server from the MapLibre project — serves PostGIS tables/functions, PMTiles, MBTiles, COG, GeoJSON, and GeoParquet; includes `martin-cp` for tile generation and `mbtiles` tooling. Martin 2.0 (December 2026) brings a redesigned web UI with a built-in style editor.
 
 - https://maplibre.org/martin/
-- https://github.com/maplibre/martin ![GitHub stars](https://img.shields.io/github/stars/maplibre/martin?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/maplibre/martin?style=flat)
+- https://github.com/maplibre/martin ![GitHub stars](https://img.shields.io/github/stars/maplibre/martin?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/maplibre/martin?style=flat)
+
+### Valhalla
+Open-source routing engine for OpenStreetMap data — turn-by-turn directions, isochrones, time-distance matrices and map matching, using tiled routing data.
+
+- https://valhalla.github.io/valhalla/
+- https://github.com/valhalla/valhalla ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/valhalla/valhalla?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/valhalla/valhalla?style=flat)
 
 ### Python geospatial
 GeoPandas, Shapely, Rasterio, Folium for analysis and quick map notebooks; leafmap for interactive mapping and geospatial analysis in Jupyter with minimal code; GeoAI for applying deep learning (segmentation, object detection, change detection, foundation models) to satellite / aerial imagery.
@@ -183,18 +189,20 @@ GeoPandas, Shapely, Rasterio, Folium for analysis and quick map notebooks; leafm
 - https://rasterio.readthedocs.io/
 - https://python-visualization.github.io/folium/latest/
 - https://leafmap.org/ — leafmap
-- https://github.com/opengeos/leafmap ![GitHub stars](https://img.shields.io/github/stars/opengeos/leafmap?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F12-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/leafmap?style=flat)
-- https://github.com/opengeos/geoai ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/opengeos/geoai?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/geoai?style=flat) — GeoAI: artificial intelligence for geospatial data (PyTorch-based)
+- https://github.com/opengeos/leafmap ![GitHub stars](https://img.shields.io/github/stars/opengeos/leafmap?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/leafmap?style=flat)
+- https://github.com/opengeos/geoai ![GitHub stars](https://img.shields.io/github/stars/opengeos/geoai?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/opengeos/geoai?style=flat) — GeoAI: artificial intelligence for geospatial data (PyTorch-based)
 
 ### Formats & tiling
 
 - https://geojson.org/ — GeoJSON
-- https://geoparquet.org/ — GeoParquet, columnar geospatial format on Apache Parquet (v2.0 in release-candidate stage)
-- https://parquet.apache.org/blog/2026/02/13/native-geospatial-types-in-apache-parquet/ — native GEOMETRY / GEOGRAPHY logical types in Apache Parquet (sometimes called “GeoParquet 2.0”)
+- https://geoparquet.org/ — GeoParquet, columnar geospatial format on Apache Parquet (v2.0, released November 2026, is built on Parquet’s native geometry/geography types)
+- https://parquet.apache.org/blog/2026/02/13/native-geospatial-types-in-apache-parquet/ — native GEOMETRY / GEOGRAPHY logical types in Apache Parquet (the foundation of GeoParquet 2.0)
 - https://geoparquet.io/ — geoparquet-io (`gpio`): CLI + Python API to convert, validate, and optimize GeoParquet (Hilbert sorting, bbox, partitioning)
 - https://pmtiles.io/ — single-file PMTiles archives
 - https://protomaps.com/ — open map tiles on PMTiles
-- https://github.com/felt/tippecanoe ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/felt/tippecanoe?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F07%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/felt/tippecanoe?style=flat) — Tippecanoe: build vector tilesets (MBTiles / PMTiles) from large GeoJSON, FlatGeobuf or CSV collections; actively maintained fork by Felt
+- https://github.com/felt/tippecanoe ![GitHub stars](https://img.shields.io/github/stars/felt/tippecanoe?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F07%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/felt/tippecanoe?style=flat) — Tippecanoe: build vector tilesets (MBTiles / PMTiles) from large GeoJSON, FlatGeobuf or CSV collections; actively maintained fork by Felt
+- https://github.com/onthegomap/planetiler ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/onthegomap/planetiler?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/onthegomap/planetiler?style=flat) — Planetiler: builds planet-scale vector tilesets (MBTiles / PMTiles) from OpenStreetMap and other sources quickly on a single machine
+- https://github.com/mbloch/mapshaper ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/mbloch/mapshaper?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/mbloch/mapshaper?style=flat) — Mapshaper: edit, simplify and convert Shapefile, GeoJSON, TopoJSON and CSV from the command line or in the browser
 - https://maplibre.org/maplibre-tile-spec/ — MapLibre Tile (MLT): column-oriented vector tile format, successor to MVT (announced Jan 2026; supported in MapLibre GL JS / Native)
 - https://h3geo.org/ — Uber H3 hexagonal hierarchical grid
 - https://stacspec.org/ — STAC (SpatioTemporal Asset Catalog): common JSON spec for describing and searching satellite imagery and other geospatial assets (v1.1; also an OGC Community Standard)
@@ -203,7 +211,7 @@ GeoPandas, Shapely, Rasterio, Folium for analysis and quick map notebooks; leafm
 ## Japan / 日本の地理空間情報
 
 ### 地理院地図・タイル
-国土地理院のベースマップとタイル一覧。出典明示で利用可能なものが多い。
+国土地理院のベースマップとタイル一覧。出典明示で利用可能なものが多い。2026年9月に中・小縮尺タイルがリニューアルされた。
 
 - https://maps.gsi.go.jp/
 - https://maps.gsi.go.jp/development/ichiran.html — 地理院タイル一覧
@@ -250,9 +258,12 @@ XAML Map Control for WPF / UWP / WinUI map UI.
 
 All curated lists maintained by [shvyac](https://github.com/shvyac):
 
+- [awesome-ai-dev-tools](https://github.com/shvyac/awesome-ai-dev-tools) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-dev-tools?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-dev-tools?style=flat&label=%F0%9F%8D%B4)
 - [awesome-AI-Powered-Executive-Dashboards](https://github.com/shvyac/awesome-AI-Powered-Executive-Dashboards) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ai-tool-for-mechanical-engineering](https://github.com/shvyac/awesome-ai-tool-for-mechanical-engineering) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%F0%9F%8D%B4)
 - [awesome-audio-softwares](https://github.com/shvyac/awesome-audio-softwares) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-audio-softwares?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-audio-softwares?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-cae](https://github.com/shvyac/awesome-automotive-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-cae?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-todo-mcp?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-todo-mcp?style=flat&label=%F0%9F%8D%B4)
 - [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ballroom-dance?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ballroom-dance?style=flat&label=%F0%9F%8D%B4)
 - [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-cad-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-cad-cae?style=flat&label=%F0%9F%8D%B4)
@@ -275,3 +286,4 @@ All curated lists maintained by [shvyac](https://github.com/shvyac):
 - [awesome-redmine-ai](https://github.com/shvyac/awesome-redmine-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-redmine-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-redmine-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-requirements-system-ai](https://github.com/shvyac/awesome-requirements-system-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-requirements-system-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-requirements-system-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-trading-stock](https://github.com/shvyac/awesome-trading-stock) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-trading-stock?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-trading-stock?style=flat&label=%F0%9F%8D%B4)
+- [awesome-web-app-design](https://github.com/shvyac/awesome-web-app-design) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-web-app-design?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-web-app-design?style=flat&label=%F0%9F%8D%B4)
